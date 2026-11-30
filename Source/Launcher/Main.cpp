@@ -370,7 +370,7 @@ int main(int argc, char** argv)
 	}
 
 	const std::string sideTitle = needsAccount || needsPassword ? config.get("Text", "SignIn", "Sign in") : (showCredentials ? config.get("Text", "Credentials", "Credentials") : config.get("Text", "SideTitle", ""));
-	const std::string sideText = config.get("Text", "SideText", "");
+	const std::string sideText = replaceAll(config.get("Text", "SideText", ""), "\\n", "\n");
 	std::vector<std::string> newsLines;
 	bool newsWrapped = false;
 	float newsScroll = 0.0f;
