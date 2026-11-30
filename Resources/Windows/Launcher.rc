@@ -1,0 +1,2 @@
+// GLFW_ICON is the name GLFW looks for, so the window and the executable share this icon.
+GLFW_ICON ICON "Launcher.ico"
